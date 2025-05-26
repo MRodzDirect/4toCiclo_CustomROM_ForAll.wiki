@@ -1,1 +1,0 @@
-Odin e instalacion del recovery
